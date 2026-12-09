@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ITBEES — Computer Courses & IT Training</title>
+  <meta name="description" content="Hands-on computer courses in AI, Cyber Security, Digital Marketing, Power BI, PGDCA, ADCA, Tally with GST and programming, across Odisha, Jharkhand, Bihar, West Bengal, Chhattisgarh and Madhya Pradesh. Plus staffing and third-party payroll services for companies.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=Source+Sans+3:wght@400..800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/hero-classroom.jpg">
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="js/tailwind-config.js"></script>
+  <script src="https://unpkg.com/lucide@0.441.0/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="home" class="bg-surface text-ink font-sans">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- ================================ HERO ================================ -->
+    <section class="relative overflow-hidden">
+      <div class="absolute -right-24 -top-24 w-[520px] h-[520px] bg-honeycomb opacity-[0.18] [mask-image:radial-gradient(closest-side,black,transparent)] pointer-events-none"></div>
+
+      <div class="relative max-w-7xl mx-auto px-5 sm:px-8 pt-10 pb-20 lg:pt-16 lg:pb-28 grid lg:grid-cols-12 gap-14 lg:gap-10 items-center">
+        <div class="lg:col-span-6">
+          <div class="flex items-center gap-3 text-sm font-semibold text-brand-deep">
+            <span class="h-px w-10 bg-brand"></span>
+            <span>Computer training institute · <span id="branch-summary">Present in 6 states</span></span>
+          </div>
+          <h1 class="mt-6 font-display text-[2.6rem] leading-[1.08] sm:text-6xl lg:text-[4.3rem] tracking-[-0.025em] text-ink">
+            Computer skills<br>that get you <em class="text-brand-deep">hired.</em>
+          </h1>
+          <p class="mt-7 text-lg sm:text-xl text-muted leading-relaxed max-w-lg">
+            Hands-on classes in computer applications, financial accounting, programming and AI. Small batches, real lab practice,
+            and a certificate when you finish.
+          </p>
+
+          <div class="mt-9 flex flex-col sm:flex-row gap-3">
+            <a href="#courses" class="inline-flex justify-center items-center gap-2 h-14 px-7 rounded-full bg-ink hover:bg-ink-soft text-surface font-semibold transition-colors">
+              Explore courses <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+            </a>
+            <a data-wa class="inline-flex justify-center items-center gap-2.5 h-14 px-7 rounded-full border border-ink/15 bg-white hover:border-ink/40 text-ink font-semibold transition-colors">
+              <span class="w-5 h-5 text-whatsapp-dark" data-wa-icon></span> Talk to a counsellor
+            </a>
+          </div>
+
+          <div class="mt-12 flex flex-wrap items-center gap-x-8 gap-y-5">
+            <div class="flex items-center gap-3">
+              <div class="flex -space-x-2.5">
+                <span class="w-10 h-10 rounded-full ring-[3px] ring-surface bg-[#d6e4fb] text-ink text-sm font-bold flex items-center justify-center">R</span>
+                <span class="w-10 h-10 rounded-full ring-[3px] ring-surface bg-[#dbeafe] text-ink text-sm font-bold flex items-center justify-center">P</span>
+                <span class="w-10 h-10 rounded-full ring-[3px] ring-surface bg-[#e0e7ff] text-ink text-sm font-bold flex items-center justify-center">A</span>
+                <span class="w-10 h-10 rounded-full ring-[3px] ring-surface bg-ink text-surface text-[11px] font-bold flex items-center justify-center">5k+</span>
+              </div>
+              <div class="text-sm leading-tight">
+                <div class="font-bold text-ink" data-site="stats.0.value"></div>
+                <div class="text-muted">students trained</div>
+              </div>
+            </div>
+            <div class="h-10 w-px bg-line hidden sm:block"></div>
+            <div class="text-sm leading-tight">
+              <div class="flex items-center gap-1.5 font-bold text-ink">
+                <span class="text-amber-400 tracking-[0.15em]">★★★★★</span><span data-site="rating.value"></span>
+              </div>
+              <div class="text-muted" data-site="rating.label"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo collage -->
+        <div class="lg:col-span-6 relative">
+          <div class="relative ml-auto w-full max-w-[540px] aspect-[5/6] rounded-[32px] overflow-hidden bg-surface-deep shadow-[0_40px_80px_-40px_rgba(14,27,44,0.45)]">
+            <img src="images/hero-classroom.jpg" alt="Students learning in a classroom" class="w-full h-full object-cover object-[65%_30%]">
+          </div>
+
+          <div class="hidden md:block absolute -left-2 lg:-left-10 top-10 w-44 aspect-square rounded-[24px] overflow-hidden ring-[6px] ring-surface shadow-xl">
+            <img src="images/lab.jpg" alt="Students practising in the computer lab" class="w-full h-full object-cover">
+          </div>
+
+          <div class="absolute left-4 right-4 -bottom-8 sm:left-auto sm:right-auto sm:-bottom-6 sm:w-72 lg:-left-6 lg:bottom-12 rounded-2xl bg-white border border-line p-5 shadow-[0_20px_40px_-20px_rgba(14,27,44,0.35)]">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-[0.14em] text-brand-deep">Next batch</span>
+              <span class="flex items-center gap-1.5 text-xs font-semibold text-whatsapp-dark">
+                <span class="w-1.5 h-1.5 rounded-full bg-whatsapp"></span>Admissions open
+              </span>
+            </div>
+            <div class="mt-2 font-display text-3xl text-ink" data-site="nextBatch.date"></div>
+            <div class="mt-1 text-sm text-muted" data-site="nextBatch.note"></div>
+            <a data-wa="Hi, I'd like to reserve a seat in the next batch." class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-ink hover:text-brand-deep">
+              Reserve your seat <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ TOOLS MARQUEE ============================ -->
+    <section class="border-y border-line bg-white" aria-label="Tools you will learn">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 py-6 flex items-center gap-8">
+        <span class="hidden md:block flex-shrink-0 text-xs font-bold uppercase tracking-[0.14em] text-muted">Tools you'll master</span>
+        <div class="marquee relative flex-1 overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_8%,black_92%,transparent)]">
+          <div id="tools" class="marquee-track flex items-center gap-10 font-display !font-normal text-[1.35rem] italic text-ink/70 whitespace-nowrap"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== COURSES =============================== -->
+    <section id="courses" class="scroll-mt-20 max-w-7xl mx-auto px-5 sm:px-8 py-24 lg:py-32">
+      <div class="grid lg:grid-cols-12 gap-8 items-end">
+        <div class="lg:col-span-7">
+          <div class="flex items-center gap-3 text-sm font-semibold text-brand-deep"><span class="h-px w-10 bg-brand"></span>Courses</div>
+          <h2 class="mt-5 font-display text-4xl sm:text-5xl leading-[1.1] text-ink">
+            Pick a course.<br><em class="text-brand-deep">Start this month.</em>
+          </h2>
+        </div>
+        <div class="lg:col-span-5">
+          <p class="text-muted leading-relaxed">Every course includes daily lab practice and a certificate on completion. Open any course to see the full syllabus.</p>
+          <label class="relative mt-5 block">
+            <span class="sr-only">Search courses</span>
+            <i data-lucide="search" class="w-[18px] h-[18px] text-muted absolute left-4 top-1/2 -translate-y-1/2"></i>
+            <input id="course-search" type="search" placeholder="Search e.g. Tally, Python, design"
+                   class="w-full h-13 py-3.5 pl-11 pr-4 rounded-full border border-line bg-white text-[15px] placeholder-muted/70 focus:outline-none focus:border-ink/40 focus:ring-4 focus:ring-brand/15 transition">
+          </label>
+        </div>
+      </div>
+
+      <div class="mt-12 -mx-5 px-5 sm:mx-0 sm:px-0 overflow-x-auto no-scrollbar">
+        <div id="category-tabs" class="mx-auto w-max flex gap-1 p-1.5 rounded-full bg-white border border-line shadow-sm"></div>
+      </div>
+
+      <!-- Course carousel: arrows on desktop, swipe on phones -->
+      <div id="course-carousel" class="relative mt-8">
+        <button id="course-prev" type="button" aria-label="Previous courses"
+                class="hidden md:flex absolute -left-3 xl:-left-7 top-1/2 -translate-y-1/2 z-10 w-12 h-12 rounded-full bg-white border-2 border-brand text-brand items-center justify-center shadow-md hover:bg-brand hover:text-white transition disabled:opacity-0 disabled:pointer-events-none">
+          <i data-lucide="chevron-left" class="w-6 h-6"></i>
+        </button>
+        <div id="course-track" class="flex items-stretch gap-5 overflow-x-auto snap-x snap-mandatory no-scrollbar py-2 -mx-5 px-5 scroll-px-5 sm:-mx-8 sm:px-8 sm:scroll-px-8 md:mx-0 md:px-0 md:scroll-px-0"></div>
+        <button id="course-next" type="button" aria-label="Next courses"
+                class="hidden md:flex absolute -right-3 xl:-right-7 top-1/2 -translate-y-1/2 z-10 w-12 h-12 rounded-full bg-white border-2 border-brand text-brand items-center justify-center shadow-md hover:bg-brand hover:text-white transition disabled:opacity-0 disabled:pointer-events-none">
+          <i data-lucide="chevron-right" class="w-6 h-6"></i>
+        </button>
+        <div class="mt-6 flex items-center gap-4">
+          <div class="relative flex-1 h-1 rounded-full bg-line overflow-hidden">
+            <div id="course-progress" class="absolute inset-y-0 left-0 rounded-full bg-brand transition-[left,width] duration-200"></div>
+          </div>
+          <span id="course-count" class="text-sm font-semibold text-muted whitespace-nowrap"></span>
+        </div>
+      </div>
+
+      <div id="course-empty" class="hidden mt-8 rounded-[22px] border border-dashed border-line bg-white p-14 text-center">
+        <p class="font-display text-3xl text-ink">Nothing matches that search.</p>
+        <p class="mt-2 text-muted">Tell us what you'd like to learn and we'll suggest the right course.</p>
+        <a data-wa class="mt-6 inline-flex items-center gap-2 h-12 px-6 rounded-full bg-ink text-surface font-semibold">
+          <span class="w-5 h-5 text-whatsapp" data-wa-icon></span> Ask on WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- ================================ WHY US ================================ -->
+    <section id="why-us" class="scroll-mt-20 bg-white border-y border-line">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 py-24 lg:py-32 grid lg:grid-cols-12 gap-14 lg:gap-16 items-center">
+        <div class="lg:col-span-5 relative">
+          <div class="aspect-[4/5] rounded-[32px] overflow-hidden bg-surface-deep">
+            <img src="images/lab.jpg" alt="Students working together on a computer in the lab" loading="lazy" class="w-full h-full object-cover">
+          </div>
+          <div class="absolute -bottom-8 right-6 sm:-right-6 rounded-2xl bg-ink text-surface p-6 w-56 shadow-2xl">
+            <div class="font-display text-4xl text-blue-300">1 : 1</div>
+            <div class="mt-2 text-sm text-surface/70 leading-snug">One student, one computer, every class.</div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 lg:pl-6">
+          <div class="flex items-center gap-3 text-sm font-semibold text-brand-deep"><span class="h-px w-10 bg-brand"></span>Why ITBEES</div>
+          <h2 class="mt-5 font-display text-4xl sm:text-5xl leading-[1.1] text-ink">
+            Taught the way you actually learn, <em class="text-brand-deep">by doing.</em>
+          </h2>
+
+          <ol class="mt-12">
+            <li class="grid grid-cols-[3.5rem_1fr] gap-4 py-6 border-t border-line">
+              <span class="font-display text-3xl text-brand leading-none">01</span>
+              <div>
+                <h3 class="text-lg font-bold text-ink">Practical from day one</h3>
+                <p class="mt-1.5 text-muted leading-relaxed">Less theory, more keyboard time. Every topic is practised in the lab the same day it's taught.</p>
+              </div>
+            </li>
+            <li class="grid grid-cols-[3.5rem_1fr] gap-4 py-6 border-t border-line">
+              <span class="font-display text-3xl text-brand leading-none">02</span>
+              <div>
+                <h3 class="text-lg font-bold text-ink">Small batches, real attention</h3>
+                <p class="mt-1.5 text-muted leading-relaxed">Limited seats per batch, so your trainer knows your name and where you're stuck.</p>
+              </div>
+            </li>
+            <li class="grid grid-cols-[3.5rem_1fr] gap-4 py-6 border-t border-line">
+              <span class="font-display text-3xl text-brand leading-none">03</span>
+              <div>
+                <h3 class="text-lg font-bold text-ink">Timings that fit your day</h3>
+                <p class="mt-1.5 text-muted leading-relaxed">Morning, afternoon and evening batches around school, college or work, with easy fee instalments.</p>
+              </div>
+            </li>
+            <li class="grid grid-cols-[3.5rem_1fr] gap-4 py-6 border-y border-line">
+              <span class="font-display text-3xl text-brand leading-none">04</span>
+              <div>
+                <h3 class="text-lg font-bold text-ink">Certificate and career support</h3>
+                <p class="mt-1.5 text-muted leading-relaxed">A certificate for your CV, plus help with resumes, interviews and finding openings.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================ STATS ================================ -->
+    <section class="relative bg-ink text-surface overflow-hidden">
+      <div class="absolute inset-0 bg-honeycomb opacity-[0.05]"></div>
+      <div id="stats" class="relative max-w-7xl mx-auto px-5 sm:px-8 py-16 grid grid-cols-2 lg:grid-cols-4 gap-y-10"></div>
+    </section>
+
+    <!-- ============================== ADMISSION ============================== -->
+    <section id="how-it-works" class="scroll-mt-20 max-w-7xl mx-auto px-5 sm:px-8 py-24 lg:py-32">
+      <div class="max-w-2xl">
+        <div class="flex items-center gap-3 text-sm font-semibold text-brand-deep"><span class="h-px w-10 bg-brand"></span>Admission</div>
+        <h2 class="mt-5 font-display text-4xl sm:text-5xl leading-[1.1] text-ink">
+          From first message to <em class="text-brand-deep">first class</em> in three steps.
+        </h2>
+      </div>
+      <ol class="mt-16 grid gap-10 md:grid-cols-3 md:gap-8">
+        <li class="border-t-2 border-ink pt-6">
+          <span class="text-sm font-bold text-muted">Step 01</span>
+          <h3 class="mt-3 font-display text-2xl text-ink">Choose a course</h3>
+          <p class="mt-3 text-muted leading-relaxed">Browse the courses and open “View more” for the full syllabus, duration and fee.</p>
+        </li>
+        <li class="border-t-2 border-ink pt-6">
+          <span class="text-sm font-bold text-muted">Step 02</span>
+          <h3 class="mt-3 font-display text-2xl text-ink">Message us on WhatsApp</h3>
+          <p class="mt-3 text-muted leading-relaxed">We'll share batch timings and fee options, and answer every question before you decide.</p>
+        </li>
+        <li class="border-t-2 border-brand pt-6">
+          <span class="text-sm font-bold text-brand-deep">Step 03</span>
+          <h3 class="mt-3 font-display text-2xl text-ink">Visit and begin</h3>
+          <p class="mt-3 text-muted leading-relaxed">Come to the centre, confirm your seat with your documents and join your batch.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- =============================== LOCATIONS =============================== -->
+    <section id="branches" class="scroll-mt-20 bg-white border-y border-line">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 py-24 lg:py-28">
+        <div class="grid lg:grid-cols-12 gap-8 items-end">
+          <div class="lg:col-span-7">
+            <div class="flex items-center gap-3 text-sm font-semibold text-brand-deep"><span class="h-px w-10 bg-brand"></span>Where we are</div>
+            <h2 class="mt-5 font-display text-4xl sm:text-5xl leading-[1.1] text-ink">
+              Present in <span id="state-count-word">six</span> states across <em class="text-brand-deep">eastern &amp; central India.</em>
+            </h2>
+          </div>
+          <p class="lg:col-span-5 text-muted leading-relaxed">
+            Same courses, same certificate and the same hands-on teaching in every state. Message us from your state and we'll share the nearest batch and timings.
+          </p>
+        </div>
+
+        <div class="mt-12 grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <figure class="lg:col-span-7 relative rounded-[28px] bg-surface border border-line p-4 sm:p-6">
+            <div class="absolute inset-0 rounded-[28px] bg-honeycomb opacity-[0.06] pointer-events-none"></div>
+            <svg id="india-map" class="relative w-full max-w-[600px] mx-auto h-auto" role="img" aria-labelledby="india-map-title"></svg>
+            <figcaption class="relative mt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-muted">
+              <span class="inline-flex items-center gap-2"><span class="w-3.5 h-3.5 rounded bg-brand"></span>Where we are</span>
+              <span class="inline-flex items-center gap-2"><span class="w-3.5 h-3.5 rounded bg-[#d3dff0]"></span>Other states</span>
+            </figcaption>
+          </figure>
+
+          <ul id="state-list" class="lg:col-span-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-1"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================== FOR COMPANIES =========================== -->
+    <section id="for-business" class="scroll-mt-20 relative bg-ink text-surface overflow-hidden">
+      <div class="absolute inset-0 bg-honeycomb opacity-[0.05] pointer-events-none"></div>
+      <div class="relative max-w-7xl mx-auto px-5 sm:px-8 py-24 lg:py-28">
+        <div class="grid lg:grid-cols-12 gap-8 items-end">
+          <div class="lg:col-span-7">
+            <div class="flex items-center gap-3 text-sm font-semibold text-blue-300"><span class="h-px w-10 bg-blue-300"></span>For companies</div>
+            <h2 class="mt-5 font-display text-4xl sm:text-5xl leading-[1.1] text-surface">
+              Beyond the classroom: <em class="text-blue-300">workforce &amp; payroll</em> for businesses.
+            </h2>
+          </div>
+          <p class="lg:col-span-5 text-surface/70 leading-relaxed">
+            Through <span class="text-surface font-semibold" data-site="company"></span>, we support companies in BFSI, banking, NBFC, fintech, insurance, retail and sales with manpower, third-party payroll and vendor management.
+          </p>
+        </div>
+
+        <ul class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <li class="rounded-2xl border border-surface/10 bg-surface/[0.04] p-6">
+            <i data-lucide="wallet" class="w-7 h-7 text-blue-300"></i>
+            <h3 class="mt-5 text-lg font-bold text-surface">Third-party payroll</h3>
+            <p class="mt-2 text-sm text-surface/60 leading-relaxed">Salary processing, salary slips and PF/ESI compliance support for your workforce.</p>
+          </li>
+          <li class="rounded-2xl border border-surface/10 bg-surface/[0.04] p-6">
+            <i data-lucide="handshake" class="w-7 h-7 text-blue-300"></i>
+            <h3 class="mt-5 text-lg font-bold text-surface">Vendorship</h3>
+            <p class="mt-2 text-sm text-surface/60 leading-relaxed">Manpower supply, field operations and day-to-day workforce coordination as your vendor.</p>
+          </li>
+          <li class="rounded-2xl border border-surface/10 bg-surface/[0.04] p-6">
+            <i data-lucide="user-check" class="w-7 h-7 text-blue-300"></i>
+            <h3 class="mt-5 text-lg font-bold text-surface">Recruitment &amp; staffing</h3>
+            <p class="mt-2 text-sm text-surface/60 leading-relaxed">Sourcing, screening, documentation and onboarding of skilled and field staff.</p>
+          </li>
+          <li class="rounded-2xl border border-surface/10 bg-surface/[0.04] p-6">
+            <i data-lucide="bar-chart-3" class="w-7 h-7 text-blue-300"></i>
+            <h3 class="mt-5 text-lg font-bold text-surface">MIS &amp; reporting</h3>
+            <p class="mt-2 text-sm text-surface/60 leading-relaxed">Daily, weekly and monthly attendance, workforce and operations reports.</p>
+          </li>
+        </ul>
+
+        <div class="mt-10 flex flex-col sm:flex-row gap-3">
+          <a href="services.html" class="inline-flex justify-center items-center gap-2 h-14 px-7 rounded-full bg-surface hover:bg-white text-ink font-semibold transition-colors">
+            View corporate services <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+          <a id="corporate-wa" class="inline-flex justify-center items-center gap-2.5 h-14 px-7 rounded-full border border-surface/30 hover:border-surface text-surface font-semibold transition-colors">
+            <span class="w-5 h-5 text-whatsapp" data-wa-icon></span> Talk to our corporate team
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= TESTIMONIALS ============================= -->
+    <!-- Placeholder reviews: replace with real student feedback before going live -->
+    <section class="bg-surface-deep border-y border-line">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 py-24 lg:py-32 grid lg:grid-cols-12 gap-12">
+        <figure class="lg:col-span-7">
+          <svg viewBox="0 0 48 36" class="w-14 h-11 text-brand" fill="currentColor" aria-hidden="true"><path d="M0 36V21.6C0 9.9 6.2 2.7 18.6 0l2.1 4.6C14.4 6.6 11 10.3 10.4 15.6H19V36H0Zm28.6 0V21.6C28.6 9.9 34.8 2.7 47.2 0l2.1 4.6C43 6.6 39.6 10.3 39 15.6h8.6V36H28.6Z"/></svg>
+          <blockquote class="mt-8 font-display !font-normal text-[1.6rem] sm:text-[2.15rem] leading-[1.3] text-ink">
+            I joined with zero computer knowledge. Six months later I was working as a computer operator, and I still message my teacher when I get stuck.
+          </blockquote>
+          <figcaption class="mt-10 flex items-center gap-4">
+            <span class="w-12 h-12 rounded-full bg-[#d6e4fb] text-ink font-bold flex items-center justify-center">P</span>
+            <span>
+              <span class="block font-bold text-ink">Priya S.</span>
+              <span class="block text-sm text-muted">Advance Diploma in Computer Application</span>
+            </span>
+          </figcaption>
+        </figure>
+
+        <div class="lg:col-span-5 grid gap-5 content-start">
+          <figure class="rounded-[22px] bg-white border border-line p-7">
+            <div class="text-amber-400 tracking-[0.15em]">★★★★★</div>
+            <blockquote class="mt-4 text-ink/80 leading-relaxed">“ADFA was completely practical. I now handle accounts, GST returns and payroll for two local businesses.”</blockquote>
+            <figcaption class="mt-6 flex items-center gap-3">
+              <span class="w-10 h-10 rounded-full bg-[#dbeafe] text-ink text-sm font-bold flex items-center justify-center">R</span>
+              <span class="text-sm"><span class="block font-bold text-ink">Rahul K.</span><span class="block text-muted">Advance Diploma in Financial Accounting</span></span>
+            </figcaption>
+          </figure>
+          <figure class="rounded-[22px] bg-white border border-line p-7">
+            <div class="text-amber-400 tracking-[0.15em]">★★★★★</div>
+            <blockquote class="mt-4 text-ink/80 leading-relaxed">“The Java course finally made programming click for me. I cleared my campus placement coding test on the first try.”</blockquote>
+            <figcaption class="mt-6 flex items-center gap-3">
+              <span class="w-10 h-10 rounded-full bg-[#e0e7ff] text-ink text-sm font-bold flex items-center justify-center">A</span>
+              <span class="text-sm"><span class="block font-bold text-ink">Aman V.</span><span class="block text-muted">Java Programming</span></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CTA BANNER ============================== -->
+    <section class="relative overflow-hidden">
+      <img src="images/cta.jpg" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover">
+      <div class="absolute inset-0 bg-ink/85"></div>
+      <div class="relative max-w-4xl mx-auto px-5 sm:px-8 py-24 lg:py-32 text-center">
+        <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.1] text-surface">
+          Not sure where to start?<br><em class="text-blue-300">Ask us. It's free.</em>
+        </h2>
+        <p class="mt-6 text-lg text-surface/70 max-w-xl mx-auto">Tell us your goal, whether that's a job, college or your own business, and we'll suggest the right course and batch.</p>
+        <div class="mt-10 flex flex-col sm:flex-row justify-center gap-3">
+          <a data-wa class="inline-flex justify-center items-center gap-2.5 h-14 px-8 rounded-full bg-brand hover:bg-brand-deep text-white font-bold transition-colors">
+            <span class="w-5 h-5" data-wa-icon></span> Chat on WhatsApp
+          </a>
+          <a data-tel class="inline-flex justify-center items-center gap-2.5 h-14 px-8 rounded-full border border-surface/30 hover:border-surface text-surface font-semibold transition-colors">
+            <i data-lucide="phone" class="w-4 h-4"></i> <span data-site="phone"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= FAQ + CONTACT ============================= -->
+    <section class="max-w-7xl mx-auto px-5 sm:px-8 py-24 lg:py-32 grid lg:grid-cols-12 gap-16">
+      <div id="faq" class="scroll-mt-24 lg:col-span-7">
+        <div class="flex items-center gap-3 text-sm font-semibold text-brand-deep"><span class="h-px w-10 bg-brand"></span>FAQ</div>
+        <h2 class="mt-5 font-display text-4xl sm:text-5xl leading-[1.1] text-ink">Good to know.</h2>
+        <div class="mt-10 border-t border-line">
+          <details class="group border-b border-line" open>
+            <summary class="cursor-pointer py-6 flex items-start justify-between gap-6">
+              <span class="text-lg font-bold text-ink">Do I need to know computers before joining?</span>
+              <i data-lucide="plus" class="toggle-icon w-5 h-5 mt-1 flex-shrink-0 text-muted"></i>
+            </summary>
+            <p class="pb-6 -mt-2 pr-10 text-muted leading-relaxed">No. Our basic and diploma courses start from switching on the computer. Trainers move at a pace that suits the batch.</p>
+          </details>
+          <details class="group border-b border-line">
+            <summary class="cursor-pointer py-6 flex items-start justify-between gap-6">
+              <span class="text-lg font-bold text-ink">Can I pay the fee in instalments?</span>
+              <i data-lucide="plus" class="toggle-icon w-5 h-5 mt-1 flex-shrink-0 text-muted"></i>
+            </summary>
+            <p class="pb-6 -mt-2 pr-10 text-muted leading-relaxed">Yes. Most courses can be paid in easy monthly instalments. Message us and we'll share the plan for your course.</p>
+          </details>
+          <details class="group border-b border-line">
+            <summary class="cursor-pointer py-6 flex items-start justify-between gap-6">
+              <span class="text-lg font-bold text-ink">Will I get a certificate?</span>
+              <i data-lucide="plus" class="toggle-icon w-5 h-5 mt-1 flex-shrink-0 text-muted"></i>
+            </summary>
+            <p class="pb-6 -mt-2 pr-10 text-muted leading-relaxed">Every student who completes the course and its final assessment receives a certificate.</p>
+          </details>
+          <details class="group border-b border-line">
+            <summary class="cursor-pointer py-6 flex items-start justify-between gap-6">
+              <span class="text-lg font-bold text-ink">What are the batch timings?</span>
+              <i data-lucide="plus" class="toggle-icon w-5 h-5 mt-1 flex-shrink-0 text-muted"></i>
+            </summary>
+            <p class="pb-6 -mt-2 pr-10 text-muted leading-relaxed">We run morning, afternoon and evening batches. Timings vary by course, so ask on WhatsApp for current slots.</p>
+          </details>
+          <details class="group border-b border-line">
+            <summary class="cursor-pointer py-6 flex items-start justify-between gap-6">
+              <span class="text-lg font-bold text-ink">Do I need coding knowledge for the AI courses?</span>
+              <i data-lucide="plus" class="toggle-icon w-5 h-5 mt-1 flex-shrink-0 text-muted"></i>
+            </summary>
+            <p class="pb-6 -mt-2 pr-10 text-muted leading-relaxed">No. "AI Tools for Everyone" and "Prompt Engineering & Generative AI" need no coding at all. Only "Python for AI & Machine Learning" expects some programming basics.</p>
+          </details>
+          <details class="group border-b border-line">
+            <summary class="cursor-pointer py-6 flex items-start justify-between gap-6">
+              <span class="text-lg font-bold text-ink">Can I attend a demo class first?</span>
+              <i data-lucide="plus" class="toggle-icon w-5 h-5 mt-1 flex-shrink-0 text-muted"></i>
+            </summary>
+            <p class="pb-6 -mt-2 pr-10 text-muted leading-relaxed">Yes. Message us to book a free demo class and see the lab and teaching style before you enrol.</p>
+          </details>
+          <details class="group border-b border-line">
+            <summary class="cursor-pointer py-6 flex items-start justify-between gap-6">
+              <span class="text-lg font-bold text-ink">Do you offer services for companies?</span>
+              <i data-lucide="plus" class="toggle-icon w-5 h-5 mt-1 flex-shrink-0 text-muted"></i>
+            </summary>
+            <p class="pb-6 -mt-2 pr-10 text-muted leading-relaxed">Yes. Through <span data-site="company"></span> we provide manpower, recruitment, third-party payroll and vendorship services to companies. <a href="services.html" class="font-semibold text-brand hover:text-brand-deep underline underline-offset-2">See corporate services</a>.</p>
+          </details>
+        </div>
+      </div>
+
+      <aside id="contact" class="scroll-mt-24 lg:col-span-5">
+        <div class="rounded-[32px] bg-ink text-surface overflow-hidden">
+          <div id="contact-media" class="aspect-[16/10] bg-ink-soft"></div>
+          <div class="p-8 sm:p-10">
+            <h2 class="font-display text-3xl text-surface">Head office</h2>
+            <ul class="mt-7 space-y-5 text-surface/75">
+              <li class="flex gap-4"><i data-lucide="map-pin" class="w-5 h-5 mt-0.5 flex-shrink-0 text-blue-300"></i><span data-site="address"></span></li>
+              <li class="flex gap-4"><i data-lucide="clock" class="w-5 h-5 mt-0.5 flex-shrink-0 text-blue-300"></i><span data-site="hours"></span></li>
+              <li class="flex gap-4"><i data-lucide="phone" class="w-5 h-5 mt-0.5 flex-shrink-0 text-blue-300"></i><a data-tel class="hover:text-surface" data-site="phone"></a></li>
+              <li class="flex gap-4"><i data-lucide="mail" class="w-5 h-5 mt-0.5 flex-shrink-0 text-blue-300"></i><a data-mail class="hover:text-surface break-all" data-site="email"></a></li>
+            </ul>
+            <a data-wa class="mt-9 w-full inline-flex justify-center items-center gap-2.5 h-14 rounded-full bg-whatsapp hover:bg-whatsapp-dark text-white font-bold transition-colors">
+              <span class="w-5 h-5" data-wa-icon></span> Message us on WhatsApp
+            </a>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/courses.js"></script>
+  <script src="js/india-map.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const { COURSES, SITE, ITB } = window;
+      const track = document.getElementById('course-track');
+      const carousel = document.getElementById('course-carousel');
+      const prevBtn = document.getElementById('course-prev');
+      const nextBtn = document.getElementById('course-next');
+      const progress = document.getElementById('course-progress');
+      const countLabel = document.getElementById('course-count');
+      const empty = document.getElementById('course-empty');
+      const tabs = document.getElementById('category-tabs');
+      const search = document.getElementById('course-search');
+      let activeCategory = 'All';
+
+      // Tools marquee (list is doubled so the loop is seamless)
+      const tools = ['MS Word', 'Excel', 'PowerPoint', 'Tally Prime', 'GST', 'Income Tax & TDS', 'Payroll', 'C++', 'Java', 'Python', 'SQL', 'HTML & CSS', 'ChatGPT', 'Copilot', 'Power BI', 'Machine Learning', 'Kali Linux', 'Wireshark', 'SEO', 'Google Ads', 'Meta Ads'];
+      const hex = '<svg viewBox="0 0 10 11" class="w-2.5 h-2.5 flex-shrink-0 text-brand not-italic" fill="currentColor"><path d="M5 0l5 2.75v5.5L5 11 0 8.25v-5.5Z"/></svg>';
+      document.getElementById('tools').innerHTML = [...tools, ...tools].map((t) => `<span>${ITB.esc(t)}</span>${hex}`).join('');
+
+      // Stats band
+      document.getElementById('stats').innerHTML = SITE.stats
+        .map(
+          (s, i) => `
+          <div class="px-2 lg:px-8 ${i % 2 ? 'border-l border-surface/10' : ''} ${i === 2 ? 'lg:border-l lg:border-surface/10' : ''}">
+            <div class="font-display text-4xl sm:text-5xl text-surface">${ITB.esc(s.value)}</div>
+            <div class="mt-2 text-sm text-surface/55">${ITB.esc(s.label)}</div>
+          </div>`
+        )
+        .join('');
+
+      // Category tabs: categories with new courses come first after "All" so they are easy to find
+      const TAB_ICONS = { All: 'layout-grid', 'AI & Data': 'sparkles', 'Cyber Security': 'shield-check', 'Digital Marketing': 'megaphone', Diploma: 'graduation-cap', Accounting: 'calculator', Design: 'palette', Programming: 'code-2', Hardware: 'cpu', Certificate: 'award' };
+      const AI_CATEGORY = 'AI & Data';
+      const allCategories = [...new Set(COURSES.map((c) => c.category))];
+      const hasNew = (cat) => COURSES.some((c) => c.category === cat && c.isNew);
+      const categories = ['All', ...allCategories.filter(hasNew), ...allCategories.filter((cat) => !hasNew(cat))];
+
+      function renderTabs() {
+        tabs.innerHTML = categories
+          .map((cat) => {
+            const active = cat === activeCategory;
+            return `<button data-cat="${ITB.esc(cat)}" class="flex-shrink-0 inline-flex items-center gap-2 h-11 px-4 sm:px-5 rounded-full text-[15px] font-semibold whitespace-nowrap transition-colors ${
+              active ? 'bg-brand text-white shadow-sm' : 'text-ink/70 hover:text-ink hover:bg-surface'
+            }"><i data-lucide="${TAB_ICONS[cat] || 'book-open'}" class="w-4 h-4"></i>${ITB.esc(cat)}${
+              hasNew(cat) && !active ? '<span class="px-1.5 py-px rounded bg-brand text-white text-[10px] font-bold uppercase">New</span>' : ''
+            }</button>`;
+          })
+          .join('');
+      }
+
+      // Each slide: ~1.2 cards visible on phones, 2 on tablets, 3 on laptops, 4 on wide screens
+      const SLIDE = 'snap-start flex-shrink-0 w-[82%] sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)] xl:w-[calc(25%-15px)]';
+
+      function renderCourses() {
+        const q = search.value.trim().toLowerCase();
+        const list = COURSES.filter(
+          (c) =>
+            (activeCategory === 'All' || c.category === activeCategory) &&
+            (!q || [c.title, c.short, c.category, ...(c.highlights || [])].join(' ').toLowerCase().includes(q))
+        );
+        // Closing slide invites a WhatsApp question for anything not listed
+        track.innerHTML = list.length
+          ? list.map((c) => `<div class="${SLIDE}">${ITB.courseCard(c)}</div>`).join('') + `
+            <div class="${SLIDE}">
+              <a href="${ITB.waLink('Hi, I am looking for a course that is not listed on your website.')}" target="_blank" rel="noopener"
+                 class="relative h-full min-h-[420px] flex flex-col justify-between rounded-2xl bg-ink text-surface p-7 overflow-hidden">
+                <span class="absolute inset-0 bg-honeycomb opacity-[0.07]"></span>
+                <span class="relative font-display text-3xl leading-[1.15]">Didn't find<br>your course?</span>
+                <span class="relative">
+                  <span class="block text-surface/70 leading-relaxed">We also run custom and short-term courses. Tell us what you need.</span>
+                  <span class="mt-6 inline-flex items-center gap-2 h-11 px-5 rounded-lg bg-brand text-white font-bold">
+                    <span class="w-5 h-5">${ITB.WHATSAPP_SVG}</span> Ask on WhatsApp
+                  </span>
+                </span>
+              </a>
+            </div>`
+          : '';
+        carousel.classList.toggle('hidden', list.length === 0);
+        empty.classList.toggle('hidden', list.length > 0);
+        countLabel.textContent = `${list.length} course${list.length === 1 ? '' : 's'}`;
+        track.scrollLeft = 0;
+        ITB.refreshIcons();
+        updateCarousel();
+      }
+
+      // Progress bar + arrow states follow the scroll position
+      function updateCarousel() {
+        const { scrollLeft, scrollWidth, clientWidth } = track;
+        const max = Math.max(scrollWidth - clientWidth, 0);
+        const visible = scrollWidth ? clientWidth / scrollWidth : 1;
+        progress.style.width = `${Math.min(visible, 1) * 100}%`;
+        progress.style.left = `${max ? (scrollLeft / scrollWidth) * 100 : 0}%`;
+        prevBtn.disabled = scrollLeft <= 4;
+        nextBtn.disabled = scrollLeft >= max - 4;
+      }
+
+      function scrollByPage(direction) {
+        track.scrollBy({ left: direction * track.clientWidth * 0.9, behavior: 'smooth' });
+      }
+      prevBtn.addEventListener('click', () => scrollByPage(-1));
+      nextBtn.addEventListener('click', () => scrollByPage(1));
+      track.addEventListener('scroll', updateCarousel, { passive: true });
+      window.addEventListener('resize', updateCarousel);
+
+      function selectCategory(cat) {
+        activeCategory = cat;
+        renderTabs();
+        renderCourses();
+      }
+
+      tabs.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-cat]');
+        if (btn) selectCategory(btn.dataset.cat);
+      });
+      search.addEventListener('input', renderCourses);
+
+      // "#ai" links (promo bar) open the AI tab and scroll to the courses
+      function handleHash() {
+        if (location.hash !== '#ai') return;
+        search.value = '';
+        selectCategory(AI_CATEGORY);
+        document.getElementById('courses').scrollIntoView({ behavior: 'smooth' });
+      }
+      window.addEventListener('hashchange', handleHash);
+
+      // Locations: India map with our states highlighted, plus a contact list
+      const states = SITE.states || [];
+      const words = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+      document.getElementById('state-count-word').textContent = words[states.length] || states.length;
+      document.getElementById('branch-summary').textContent = `Present in ${states.length} states`;
+      document.getElementById('corporate-wa').href = ITB.corporateWaLink();
+      document.getElementById('corporate-wa').target = '_blank';
+      document.getElementById('corporate-wa').rel = 'noopener';
+
+      const map = document.getElementById('india-map');
+      const ours = new Map(states.map((st) => [st.id, st]));
+      const LABEL_POS = {
+        top: (x, y) => [x, y - 12, 'middle'],
+        bottom: (x, y) => [x, y + 21, 'middle'],
+        left: (x, y) => [x - 11, y + 4.5, 'end'],
+        right: (x, y) => [x + 11, y + 4.5, 'start'],
+      };
+      if (window.INDIA_MAP) {
+        map.setAttribute('viewBox', INDIA_MAP.viewBox);
+        // Our states are drawn last so their outlines sit on top of the neighbours'
+        const shapes = [...INDIA_MAP.states].sort((a, b) => ours.has(a.id) - ours.has(b.id));
+        map.innerHTML =
+          `<title id="india-map-title">Map of India highlighting ${ITB.esc(states.map((st) => st.name).join(', '))}</title>` +
+          shapes
+            .map((st) =>
+              ours.has(st.id)
+                ? `<path d="${st.d}" data-state="${st.id}" class="map-state is-ours"><title>${ITB.esc(st.name)}</title></path>`
+                : `<path d="${st.d}" class="map-state"></path>`
+            )
+            .join('') +
+          states
+            .filter((st) => st.pin)
+            .map((st) => {
+              const [x, y] = st.pin;
+              const [lx, ly, anchor] = (LABEL_POS[st.label] || LABEL_POS.bottom)(x, y);
+              return `<g class="map-pin" data-state="${st.id}" aria-hidden="true">
+                  <circle cx="${x}" cy="${y}" r="9" class="map-pin-pulse"></circle>
+                  <circle cx="${x}" cy="${y}" r="5" class="map-pin-dot"></circle>
+                  <text x="${lx}" y="${ly}" text-anchor="${anchor}" class="map-label">${ITB.esc(st.name)}</text>
+                </g>`;
+            })
+            .join('');
+      }
+
+      const stateList = document.getElementById('state-list');
+      stateList.innerHTML = states
+        .map(
+          (st, i) => `
+          <li data-state="${st.id}" class="state-row flex items-center gap-4 rounded-2xl border border-line bg-surface pl-5 pr-3 py-3 transition">
+            <span class="font-display text-xl text-brand w-7 flex-shrink-0">${String(i + 1).padStart(2, '0')}</span>
+            <span class="flex-1 min-w-0 font-display text-xl text-ink truncate">${ITB.esc(st.name)}</span>
+            <a href="${ITB.telHref(st.phone)}" aria-label="Call our ${ITB.esc(st.name)} team"
+               class="w-10 h-10 flex-shrink-0 rounded-full border border-line bg-white hover:border-ink/40 text-ink flex items-center justify-center transition-colors">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+            </a>
+            <a href="${ITB.stateWaLink(st)}" target="_blank" rel="noopener" aria-label="WhatsApp our ${ITB.esc(st.name)} team"
+               class="w-10 h-10 flex-shrink-0 rounded-full bg-green-700 hover:bg-green-800 text-white flex items-center justify-center transition-colors">
+              <span class="w-[18px] h-[18px]">${ITB.WHATSAPP_SVG}</span>
+            </a>
+          </li>`
+        )
+        .join('');
+
+      // Hovering a state on the map or in the list highlights it in both places
+      function highlightState(id) {
+        document.querySelectorAll('#branches [data-state]').forEach((el) => el.classList.toggle('is-active', el.dataset.state === id));
+      }
+      [map, stateList].forEach((root) => {
+        root.addEventListener('pointerover', (e) => {
+          const el = e.target.closest('[data-state]');
+          if (el) highlightState(el.dataset.state);
+        });
+        root.addEventListener('pointerleave', () => highlightState(null));
+        root.addEventListener('focusin', (e) => {
+          const el = e.target.closest('[data-state]');
+          if (el) highlightState(el.dataset.state);
+        });
+        root.addEventListener('focusout', () => highlightState(null));
+      });
+
+      // Map if configured, otherwise a photo of the students
+      document.getElementById('contact-media').innerHTML = SITE.mapEmbedUrl
+        ? `<iframe src="${ITB.esc(SITE.mapEmbedUrl)}" class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to ${ITB.esc(SITE.name)}"></iframe>`
+        : `<img src="images/students.jpg" alt="Students at ${ITB.esc(SITE.name)}" loading="lazy" class="w-full h-full object-cover">`;
+
+      renderTabs();
+      renderCourses();
+      handleHash();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "coaching-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Runs the backend API and both frontends together",
+  "scripts": {
+    "postinstall": "npm run install:all",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend-admin && npm install --prefix frontend-superadmin",
+    "start": "npm run dev",
+    "dev": "concurrently -k -n api,admin,superadmin -c blue,green,magenta \"npm run dev --prefix backend\" \"npm run dev --prefix frontend-admin\" \"npm run dev --prefix frontend-superadmin\"",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend-admin && npm run build --prefix frontend-superadmin",
+    "start:prod": "concurrently -k -n api,admin,superadmin -c blue,green,magenta \"npm start --prefix backend\" \"npm start --prefix frontend-admin\" \"npm start --prefix frontend-superadmin\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

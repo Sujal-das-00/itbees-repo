@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course — ITBEES</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=Source+Sans+3:wght@400..800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="js/tailwind-config.js"></script>
+  <script src="https://unpkg.com/lucide@0.441.0/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<!-- data-no-fab: this page has its own sticky enquiry bar on mobile -->
+<body data-page="course" data-no-fab class="bg-surface text-ink font-sans pb-24 lg:pb-0">
+  <div id="site-header"></div>
+  <main id="course-root"></main>
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/courses.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const { COURSES, SITE, ITB } = window;
+      const { esc, formatFee, courseEnquiry, telHref, WHATSAPP_SVG } = ITB;
+      const root = document.getElementById('course-root');
+      const id = new URLSearchParams(location.search).get('id');
+      const c = COURSES.find((x) => x.id === id);
+
+      if (!c) {
+        root.innerHTML = `
+          <section class="max-w-xl mx-auto px-5 py-32 text-center">
+            <p class="font-display text-5xl text-ink">Course not found.</p>
+            <p class="mt-4 text-muted">It may have been renamed or removed. Have a look at everything we teach.</p>
+            <a href="index.html#courses" class="mt-8 inline-flex items-center gap-2 h-12 px-6 rounded-full bg-ink text-surface font-semibold">
+              <i data-lucide="arrow-left" class="w-4 h-4"></i> All courses
+            </a>
+          </section>`;
+        ITB.refreshIcons();
+        return;
+      }
+
+      document.title = `${c.title} — ${SITE.name}`;
+      const enquire = courseEnquiry(c);
+      const related = COURSES.filter((x) => x.id !== c.id && x.category === c.category)
+        .concat(COURSES.filter((x) => x.id !== c.id && x.category !== c.category))
+        .slice(0, 3);
+      const facts = [
+        ['Duration', c.duration],
+        ['Level', c.level],
+        ['Mode', c.mode],
+        ['Certificate', 'On completion'],
+      ];
+      const eyebrow = (text) => `<div class="flex items-center gap-3 text-sm font-semibold text-brand-deep"><span class="h-px w-10 bg-brand"></span>${text}</div>`;
+
+      root.innerHTML = `
+        <!-- Course hero -->
+        <section class="max-w-7xl mx-auto px-5 sm:px-8 pt-8 pb-16 lg:pb-24">
+          <nav class="text-sm text-muted flex items-center gap-2 flex-wrap">
+            <a href="index.html" class="hover:text-ink">Home</a><span class="text-line">/</span>
+            <a href="index.html#courses" class="hover:text-ink">Courses</a><span class="text-line">/</span>
+            <span class="text-ink truncate max-w-[60vw]">${esc(c.title)}</span>
+          </nav>
+
+          <div class="mt-10 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            <div class="lg:col-span-7">
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full border border-line bg-white text-xs font-semibold text-ink">${esc(c.category)}</span>
+                ${c.isNew ? '<span class="px-3 py-1 rounded-full bg-brand text-white text-xs font-bold">New</span>' : ''}
+                ${c.popular ? '<span class="px-3 py-1 rounded-full bg-amber-400 text-ink text-xs font-bold">Most popular</span>' : ''}
+              </div>
+              <h1 class="mt-6 font-display text-[2.3rem] sm:text-5xl lg:text-[3.5rem] leading-[1.08] tracking-[-0.025em] text-ink">${esc(c.title)}</h1>
+              <p class="mt-6 text-lg sm:text-xl text-muted leading-relaxed max-w-2xl">${esc(c.short)}</p>
+
+              <dl class="mt-10 grid grid-cols-2 sm:grid-cols-4 border-y border-line">
+                ${facts
+                  .map(
+                    ([label, value], i) => `
+                  <div class="py-5 ${i % 2 ? 'pl-5 border-l border-line' : 'sm:pl-0'} ${i === 2 ? 'sm:pl-5 sm:border-l sm:border-line' : ''} ${i > 1 ? 'border-t border-line sm:border-t-0' : ''}">
+                    <dt class="text-xs font-bold uppercase tracking-[0.12em] text-muted">${label}</dt>
+                    <dd class="mt-1.5 font-semibold text-ink">${esc(value)}</dd>
+                  </div>`
+                  )
+                  .join('')}
+              </dl>
+            </div>
+            <div class="lg:col-span-5">
+              <div class="aspect-[4/3] lg:aspect-[4/5] rounded-[32px] overflow-hidden bg-surface-deep shadow-[0_40px_80px_-40px_rgba(14,27,44,0.45)]">
+                <img src="${esc(c.image)}" alt="" class="w-full h-full object-cover">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Details -->
+        <section class="bg-white border-y border-line">
+          <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16 lg:py-24 grid lg:grid-cols-12 gap-14">
+            <div class="lg:col-span-8 space-y-16">
+              <div>
+                ${eyebrow('Overview')}
+                <h2 class="mt-5 font-display text-3xl sm:text-4xl text-ink leading-[1.15]">About this course</h2>
+                <p class="mt-6 text-lg text-ink/75 leading-relaxed">${esc(c.overview)}</p>
+              </div>
+
+              <div>
+                ${eyebrow('Outcomes')}
+                <h2 class="mt-5 font-display text-3xl sm:text-4xl text-ink leading-[1.15]">What you'll learn</h2>
+                <ul class="mt-8 grid sm:grid-cols-2 gap-x-10 border-t border-line">
+                  ${(c.highlights || [])
+                    .map(
+                      (h) => `<li class="flex items-center gap-4 py-4 border-b border-line text-ink">
+                        <span class="w-7 h-7 rounded-full bg-brand-soft text-brand-deep flex items-center justify-center flex-shrink-0"><i data-lucide="check" class="w-4 h-4"></i></span>${esc(h)}
+                      </li>`
+                    )
+                    .join('')}
+                </ul>
+              </div>
+
+              <div>
+                ${eyebrow('Syllabus')}
+                <div class="mt-5 flex flex-wrap items-end justify-between gap-4">
+                  <h2 class="font-display text-3xl sm:text-4xl text-ink leading-[1.15]">Course modules</h2>
+                  <span class="text-sm font-semibold text-muted">${(c.syllabus || []).length} modules · ${(c.syllabus || []).reduce((n, m) => n + m.topics.length, 0)} topics</span>
+                </div>
+                <div class="mt-8 border-t border-line">
+                  ${(c.syllabus || [])
+                    .map(
+                      (m, i) => `
+                    <details class="border-b border-line" ${i === 0 ? 'open' : ''}>
+                      <summary class="cursor-pointer py-6 grid grid-cols-[3rem_1fr_auto] items-center gap-4">
+                        <span class="font-display text-2xl text-brand leading-none">${String(i + 1).padStart(2, '0')}</span>
+                        <span>
+                          <span class="block text-lg font-bold text-ink">${esc(m.module)}</span>
+                          <span class="block text-sm text-muted">${m.topics.length} topics</span>
+                        </span>
+                        <i data-lucide="plus" class="toggle-icon w-5 h-5 text-muted"></i>
+                      </summary>
+                      <div class="pb-6 pl-16 flex flex-wrap gap-2">
+                        ${m.topics.map((t) => `<span class="px-3 py-1.5 rounded-full bg-surface border border-line text-sm text-ink/80">${esc(t)}</span>`).join('')}
+                      </div>
+                    </details>`
+                    )
+                    .join('')}
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-6">
+                <div class="rounded-[22px] border border-line bg-surface p-7">
+                  <i data-lucide="user-round-check" class="w-6 h-6 text-brand-deep"></i>
+                  <h3 class="mt-4 font-display text-2xl text-ink">Who can join</h3>
+                  <p class="mt-3 text-ink/75 leading-relaxed">${esc(c.eligibility)}</p>
+                </div>
+                <div class="rounded-[22px] border border-line bg-surface p-7">
+                  <i data-lucide="briefcase-business" class="w-6 h-6 text-brand-deep"></i>
+                  <h3 class="mt-4 font-display text-2xl text-ink">Where it can take you</h3>
+                  <ul class="mt-4 space-y-2">
+                    ${(c.careers || []).map((x) => `<li class="flex items-center gap-2.5 text-ink/80"><span class="w-1.5 h-1.5 rounded-full bg-brand"></span>${esc(x)}</li>`).join('')}
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Enquiry card -->
+            <aside class="lg:col-span-4">
+              <div class="lg:sticky lg:top-28 rounded-[28px] border border-line bg-surface p-7 sm:p-8">
+                <div class="text-sm font-semibold text-muted">Course fee</div>
+                <div class="mt-2 flex items-baseline gap-3 flex-wrap">
+                  <span class="font-display text-5xl text-ink leading-none">${formatFee(c.fee)}</span>
+                  ${c.oldFee ? `<span class="text-lg text-muted line-through">${formatFee(c.oldFee)}</span>` : ''}
+                </div>
+                ${c.oldFee && c.fee ? `<div class="mt-3 inline-flex px-3 py-1 rounded-full bg-brand-soft text-brand-deep text-sm font-bold">You save ${formatFee(c.oldFee - c.fee)}</div>` : ''}
+                <ul class="mt-7 pt-6 border-t border-line space-y-3.5 text-[15px] text-ink/80">
+                  <li class="flex items-center gap-3"><i data-lucide="calendar-days" class="w-[18px] h-[18px] text-muted"></i>${esc(c.duration)}</li>
+                  <li class="flex items-center gap-3"><i data-lucide="map-pin" class="w-[18px] h-[18px] text-muted"></i>${esc(c.mode)}</li>
+                  <li class="flex items-center gap-3"><i data-lucide="wallet" class="w-[18px] h-[18px] text-muted"></i>Easy monthly instalments</li>
+                  <li class="flex items-center gap-3"><i data-lucide="award" class="w-[18px] h-[18px] text-muted"></i>Certificate on completion</li>
+                </ul>
+                <a href="${enquire}" target="_blank" rel="noopener"
+                   class="mt-8 w-full inline-flex justify-center items-center gap-2.5 h-14 rounded-full bg-whatsapp hover:bg-whatsapp-dark text-white font-bold transition-colors">
+                  <span class="w-5 h-5">${WHATSAPP_SVG}</span> Enquire on WhatsApp
+                </a>
+                <a href="${telHref()}"
+                   class="mt-3 w-full inline-flex justify-center items-center gap-2 h-14 rounded-full border border-ink/15 bg-white hover:border-ink/40 text-ink font-semibold transition-colors">
+                  <i data-lucide="phone" class="w-4 h-4"></i> ${esc(SITE.phone)}
+                </a>
+                <div class="mt-6 flex items-start gap-3 rounded-2xl bg-white border border-line p-4">
+                  <span class="mt-1 w-2 h-2 rounded-full bg-whatsapp flex-shrink-0"></span>
+                  <p class="text-sm text-muted leading-snug">Next batch starts <b class="text-ink">${esc(SITE.nextBatch.date)}</b>. ${esc(SITE.nextBatch.note)}.</p>
+                </div>
+                ${(SITE.states || []).length ? `
+                <div class="mt-5">
+                  <div class="text-xs font-bold uppercase tracking-[0.12em] text-muted">Available in</div>
+                  <div class="mt-2.5 flex flex-wrap gap-1.5">
+                    ${SITE.states.map((st) => `<a href="${ITB.stateWaLink(st, `Hi ${SITE.name}, I'm from ${st.name} and interested in the "${c.title}" course. Please share the batch timings and admission details.`)}" target="_blank" rel="noopener" class="px-2.5 py-1 rounded-full bg-white border border-line text-xs font-semibold text-ink hover:border-brand hover:text-brand transition-colors">${esc(st.name)}</a>`).join('')}
+                  </div>
+                </div>` : ''}
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- Related courses -->
+        <section class="max-w-7xl mx-auto px-5 sm:px-8 py-20 lg:py-28">
+          <div class="flex items-end justify-between gap-6">
+            <h2 class="font-display text-3xl sm:text-4xl text-ink leading-[1.15]">You might also like</h2>
+            <a href="index.html#courses" class="hidden sm:inline-flex items-center gap-1.5 text-sm font-semibold text-ink hover:text-brand-deep">All courses <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+          </div>
+          <div class="mt-10 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">${related.map(ITB.courseCard).join('')}</div>
+        </section>
+
+        <!-- Mobile sticky enquiry bar -->
+        <div class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur border-t border-line px-5 py-3 flex items-center gap-4">
+          <div class="min-w-0">
+            <div class="text-xs text-muted">Course fee</div>
+            <div class="font-display text-2xl leading-none text-ink">${formatFee(c.fee)}</div>
+          </div>
+          <a href="${enquire}" target="_blank" rel="noopener"
+             class="ml-auto inline-flex items-center gap-2 h-12 px-6 rounded-full bg-whatsapp text-white font-bold">
+            <span class="w-5 h-5">${WHATSAPP_SVG}</span> Enquire now
+          </a>
+        </div>`;
+      ITB.refreshIcons();
+    });
+  </script>
+</body>
+</html>

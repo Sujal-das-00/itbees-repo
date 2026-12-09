@@ -1,0 +1,135 @@
+/* Small additions Tailwind utilities don't cover */
+
+html {
+  scroll-behavior: smooth;
+  /* Source Sans 3 runs small; 17px base keeps body copy comfortable to read */
+  font-size: 106.25%;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #dbe7fd;
+  color: #0b1f3a;
+}
+
+/* Serif headings: semibold with slightly tightened spacing */
+.font-display {
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+/* Honeycomb texture used behind the hero and on dark bands */
+.bg-honeycomb {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cpath d='M28 66L0 50V16L28 0l28 16v34L28 66zm0 0v34' fill='none' stroke='%231f5bd8' stroke-width='1.2'/%3E%3C/svg%3E");
+  background-size: 56px 100px;
+}
+
+/* Tools marquee */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.marquee-track {
+  width: max-content;
+  animation: marquee 45s linear infinite;
+}
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Accordions (FAQ + syllabus) */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details .toggle-icon {
+  transition: transform 0.25s ease;
+}
+details[open] .toggle-icon {
+  transform: rotate(45deg);
+}
+
+/* Let the sticky header stick to the page, not just its wrapper div */
+#site-header {
+  display: contents;
+}
+
+/* Hide scrollbars on horizontal carousels/tab rows (still scrollable) */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Header gains a hairline once the page scrolls */
+.site-header.is-scrolled {
+  box-shadow: 0 1px 0 #d9e2ef, 0 10px 30px -20px rgba(11, 31, 58, 0.25);
+}
+
+/* India map (Locations section) */
+.map-state {
+  fill: #d3dff0;
+  stroke: #f2f6fc;
+  stroke-width: 0.8;
+  stroke-linejoin: round;
+}
+.map-state.is-ours {
+  fill: #1f5bd8;
+  stroke: #ffffff;
+  stroke-width: 1.1;
+  cursor: pointer;
+  transition: fill 0.2s ease;
+}
+.map-state.is-ours.is-active {
+  fill: #0b1f3a;
+}
+.map-pin {
+  pointer-events: none;
+}
+.map-pin-dot {
+  fill: #ffffff;
+  stroke: #0b1f3a;
+  stroke-width: 2;
+}
+.map-pin-pulse {
+  fill: #ffffff;
+  opacity: 0.5;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: map-pulse 2.4s ease-out infinite;
+}
+.map-label {
+  font-family: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  fill: #0b1f3a;
+  stroke: #ffffff;
+  stroke-width: 3.5px;
+  stroke-linejoin: round;
+  paint-order: stroke;
+}
+/* On small screens the labels would be too small to read; the list below the map names the states */
+@media (max-width: 639px) {
+  .map-label { display: none; }
+}
+@keyframes map-pulse {
+  from { transform: scale(0.6); opacity: 0.7; }
+  to { transform: scale(2.2); opacity: 0; }
+}
+.state-row.is-active {
+  border-color: #1f5bd8;
+  background: #e6eefc;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .marquee-track { animation: none; }
+  .map-pin-pulse { animation: none; }
+  * { transition-duration: 0.01ms !important; }
+}
